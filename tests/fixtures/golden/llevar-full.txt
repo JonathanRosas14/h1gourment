@@ -1,0 +1,7 @@
+*Pedido H1 Gourmet*
+Tipo: Para llevar
+--
+2 x Perro sencillo - $28.000
+--
+Subtotal: $28.000
+*Total: $28.000*

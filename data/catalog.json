@@ -1,0 +1,649 @@
+{
+ "addOns": [
+  {
+   "id": "a-tocineta",
+   "name": "Tocineta",
+   "price": 3000
+  },
+  {
+   "id": "a-queso-extra",
+   "name": "Queso extra",
+   "price": 4000
+  }
+ ],
+ "categories": [
+  {
+   "id": "entradas",
+   "name": "Entradas",
+   "note": "Para picar",
+   "products": [
+    {
+     "id": "p001",
+     "name": "Porción de yucas",
+     "price": 10000,
+     "description": "7 unidades de yuca"
+    },
+    {
+     "id": "p002",
+     "name": "Porción de papas a la francesa",
+     "price": 10000,
+     "description": "180 gramos de papas"
+    },
+    {
+     "id": "p003",
+     "name": "Aros de cebolla apanada",
+     "price": 10000,
+     "description": "8 aros de cebolla apanados"
+    },
+    {
+     "id": "p004",
+     "name": "Papas gratinadas personal",
+     "price": 12000,
+     "description": "220 gramos de papas a la francesa"
+    },
+    {
+     "id": "p005",
+     "name": "Papas gratinadas para 2 personas",
+     "price": 20000,
+     "description": "400 gramos de papas a la francesa"
+    },
+    {
+     "id": "p006",
+     "name": "Moneditas de plátano y chicharrón",
+     "price": 22000,
+     "description": "300 gramos de plátano verde"
+    }
+   ]
+  },
+  {
+   "id": "hamburguesas",
+   "name": "Hamburguesas",
+   "note": "Pan artesanal",
+   "products": [
+    {
+     "id": "p007",
+     "name": "Hamburguesa sencilla",
+     "price": 18000,
+     "description": "Pan brioche, carne casera",
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p008",
+     "name": "Hamburguesa de filete",
+     "price": 18000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p009",
+     "name": "Hamburguesa con tocineta",
+     "price": 22000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p010",
+     "name": "Hamburguesa 200 gramos",
+     "price": 25000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p011",
+     "name": "Hambur patacón",
+     "price": 25000,
+     "description": "Patacón aplastado, carne de res",
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p012",
+     "name": "Hamburguesa con queso fundido",
+     "price": 27000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p013",
+     "name": "Hamburguesa doble carne",
+     "price": 27000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p014",
+     "name": "Hamburguesa mixta",
+     "price": 27000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p015",
+     "name": "Frisby más papa",
+     "price": 28000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    },
+    {
+     "id": "p016",
+     "name": "Crispy mixta",
+     "price": 30000,
+     "addOnIds": [
+      "a-tocineta",
+      "a-queso-extra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perros",
+   "name": "Perros",
+   "note": "Pan brioche",
+   "products": [
+    {
+     "id": "p017",
+     "name": "Perro sencillo",
+     "price": 14000,
+     "description": "Pan brioche, salchicha rica"
+    },
+    {
+     "id": "p018",
+     "name": "Perro ranchero",
+     "price": 22000,
+     "description": "Pan brioche, ranchera, tocineta"
+    },
+    {
+     "id": "p019",
+     "name": "Perro pollo",
+     "price": 25000,
+     "description": "Pan brioche, salchicha rica, pollo"
+    },
+    {
+     "id": "p020",
+     "name": "Choriperro",
+     "price": 25000,
+     "description": "Pan brioche, chorizo de cerdo"
+    },
+    {
+     "id": "p021",
+     "name": "Perro mega queso",
+     "price": 25000,
+     "description": "Pan brioche, ranchera, tocineta"
+    },
+    {
+     "id": "p022",
+     "name": "Perro crospy",
+     "price": 25000,
+     "description": "Pan brioche, salchicha americana"
+    }
+   ]
+  },
+  {
+   "id": "sandwiches",
+   "name": "Sándwiches",
+   "note": "Pan artesanal de orégano",
+   "products": [
+    {
+     "id": "p023",
+     "name": "Sándwich ropa vieja",
+     "price": 25000
+    },
+    {
+     "id": "p024",
+     "name": "Sándwich de pollo",
+     "price": 25000
+    },
+    {
+     "id": "p025",
+     "name": "Sándwich de filete de cerdo",
+     "price": 25000
+    },
+    {
+     "id": "p026",
+     "name": "Sándwich de costilla BBQ",
+     "price": 25000,
+     "description": "Pan de orégano, carne ahumada"
+    },
+    {
+     "id": "p027",
+     "name": "Sándwich de filete de pollo",
+     "price": 25000
+    },
+    {
+     "id": "p028",
+     "name": "Sándwich de chuleta de lomo de cerdo",
+     "price": 25000,
+     "description": "Más papa a la francesa"
+    },
+    {
+     "id": "p029",
+     "name": "Sándwich mixto",
+     "price": 25000
+    }
+   ]
+  },
+  {
+   "id": "colitas",
+   "name": "Colitas",
+   "note": "Pan artesanal de orégano",
+   "products": [
+    {
+     "id": "p030",
+     "name": "Colita hawaiana",
+     "price": 18000
+    },
+    {
+     "id": "p031",
+     "name": "Colita de carne",
+     "price": 18000
+    },
+    {
+     "id": "p032",
+     "name": "Colita de pollo",
+     "price": 18000
+    },
+    {
+     "id": "p033",
+     "name": "Colita mixta",
+     "price": 20000
+    }
+   ]
+  },
+  {
+   "id": "aplastados",
+   "name": "Aplastados",
+   "note": "Pan artesanal de orégano",
+   "products": [
+    {
+     "id": "p034",
+     "name": "Aplastado de carne",
+     "price": 14000
+    },
+    {
+     "id": "p035",
+     "name": "Aplastado de pollo",
+     "price": 14000
+    },
+    {
+     "id": "p036",
+     "name": "Aplastado mixto",
+     "price": 14000
+    }
+   ]
+  },
+  {
+   "id": "arepas",
+   "name": "Arepas",
+   "note": "De maíz",
+   "products": [
+    {
+     "id": "p037",
+     "name": "Arepa ranchera",
+     "price": 20000,
+     "description": "Arepa de maíz, salchicha ranchera"
+    },
+    {
+     "id": "p038",
+     "name": "Arepa especial",
+     "price": 20000,
+     "description": "Arepa de maíz, tocineta ahumada"
+    },
+    {
+     "id": "p039",
+     "name": "Arepa hawaiana",
+     "price": 20000,
+     "description": "Arepa de maíz, queso mozzarella"
+    },
+    {
+     "id": "p040",
+     "name": "Arepa con todo",
+     "price": 20000,
+     "description": "Arepa de maíz, carne y pollo"
+    }
+   ]
+  },
+  {
+   "id": "alas",
+   "name": "Alas",
+   "note": "Con papa a la francesa",
+   "products": [
+    {
+     "id": "p041",
+     "name": "Alas x 6 BBQ",
+     "price": 26000,
+     "description": "Alas por 6 piezas"
+    },
+    {
+     "id": "p042",
+     "name": "Alas x 6 BBQ picantes",
+     "price": 26000,
+     "description": "Alas por 6 piezas"
+    },
+    {
+     "id": "p043",
+     "name": "Alas x 6 miel mostaza",
+     "price": 26000,
+     "description": "Alas por 6 piezas"
+    },
+    {
+     "id": "p044",
+     "name": "Alas x 6 en salsa agridulce",
+     "price": 26000,
+     "description": "Alas por 6 piezas"
+    },
+    {
+     "id": "p045",
+     "name": "Bombones de pollo",
+     "price": 30000,
+     "description": "7 piezas de bombones de pollo"
+    },
+    {
+     "id": "p046",
+     "name": "Alas x 9 piezas BBQ",
+     "price": 36000,
+     "description": "Alas por 9 piezas"
+    },
+    {
+     "id": "p047",
+     "name": "Alas x 9 piezas BBQ picantes",
+     "price": 36000,
+     "description": "Alas por 9 piezas"
+    },
+    {
+     "id": "p048",
+     "name": "Alas x 9 piezas miel mostaza",
+     "price": 36000,
+     "description": "Alas por 9 piezas"
+    }
+   ]
+  },
+  {
+   "id": "salchipapas",
+   "name": "Salchipapas",
+   "note": "Rancheras y tradicionales",
+   "products": [
+    {
+     "id": "p049",
+     "name": "Salchipapa tradicional sencilla",
+     "price": 12000
+    },
+    {
+     "id": "p050",
+     "name": "Ranchera gratinada personal",
+     "price": 18000
+    },
+    {
+     "id": "p051",
+     "name": "Salchipapa ranchera especial",
+     "price": 27000
+    },
+    {
+     "id": "p052",
+     "name": "Salchipapa tradicional especial",
+     "price": 32000
+    },
+    {
+     "id": "p053",
+     "name": "Ranchera para dos personas",
+     "price": 42000
+    },
+    {
+     "id": "p054",
+     "name": "Ranchera con chicharrón",
+     "price": 52000
+    },
+    {
+     "id": "p055",
+     "name": "Ranchera para tres personas",
+     "price": 65000
+    },
+    {
+     "id": "p056",
+     "name": "Ranchera para cinco personas",
+     "price": 100000
+    }
+   ]
+  },
+  {
+   "id": "con-maicitos",
+   "name": "Con maicitos",
+   "note": "Gratinados",
+   "products": [
+    {
+     "id": "p057",
+     "name": "Mazorca americana",
+     "price": 25000
+    },
+    {
+     "id": "p058",
+     "name": "Maicitos rancheros",
+     "price": 25000
+    }
+   ]
+  },
+  {
+   "id": "platano",
+   "name": "Plátano",
+   "note": "Delicias con plátano",
+   "products": [
+    {
+     "id": "p059",
+     "name": "Canastas de plátano agridulces",
+     "price": 25000,
+     "description": "Tres unidades"
+    },
+    {
+     "id": "p060",
+     "name": "Maduro gratinado",
+     "price": 25000,
+     "description": "Plátano maduro, tocineta, maicitos"
+    },
+    {
+     "id": "p061",
+     "name": "Maduro ranchero personal",
+     "price": 25000,
+     "description": "Plátano maduro, ranchera, maicitos"
+    },
+    {
+     "id": "p062",
+     "name": "Maduro especial con carne",
+     "price": 25000,
+     "description": "Plátano maduro, carne desmechada"
+    },
+    {
+     "id": "p063",
+     "name": "Patacón especial",
+     "price": 26000,
+     "description": "Dos tapas de patacón, tocineta"
+    }
+   ]
+  },
+  {
+   "id": "asados",
+   "name": "Asados",
+   "note": "Con papa y acompañamientos",
+   "products": [
+    {
+     "id": "p064",
+     "name": "Dúo de chorizos",
+     "price": 25000,
+     "description": "Dos chorizos de cerdo"
+    },
+    {
+     "id": "p065",
+     "name": "Chicharrón especial",
+     "price": 28000
+    },
+    {
+     "id": "p066",
+     "name": "Especial 3 carnes",
+     "price": 35000,
+     "description": "Carne de res, pollo y chorizo"
+    },
+    {
+     "id": "p067",
+     "name": "Costillas a la BBQ",
+     "price": 35000,
+     "description": "Carne ahumada, papa a la francesa"
+    },
+    {
+     "id": "p068",
+     "name": "Pierna de cerdo",
+     "price": 35000
+    },
+    {
+     "id": "p069",
+     "name": "Cadera especial",
+     "price": 35000,
+     "description": "Carne de res, papas a la francesa"
+    },
+    {
+     "id": "p070",
+     "name": "Filete de pollo",
+     "price": 35000
+    },
+    {
+     "id": "p071",
+     "name": "Filete de pollo gratinado",
+     "price": 38000,
+     "description": "Filete de pollo, queso mozzarella"
+    },
+    {
+     "id": "p072",
+     "name": "Churrasco de res",
+     "price": 45000,
+     "description": "Carne de res"
+    },
+    {
+     "id": "p073",
+     "name": "Punta de anca",
+     "price": 48000,
+     "description": "Carne de res, yucas"
+    }
+   ]
+  },
+  {
+   "id": "picadas",
+   "name": "Picadas",
+   "note": "Para compartir",
+   "products": [
+    {
+     "id": "p074",
+     "name": "Picada para 3 personas",
+     "price": 60000,
+     "description": "Carne de res, pollo, cerdo"
+    },
+    {
+     "id": "p075",
+     "name": "Picada para 6 personas",
+     "price": 90000,
+     "description": "Carne de res, pollo, cerdo, chicharrón"
+    }
+   ]
+  },
+  {
+   "id": "bebidas",
+   "name": "Bebidas",
+   "note": "Bien frías",
+   "products": [
+    {
+     "id": "p076",
+     "name": "Agua brisa 600 ml",
+     "price": 3000
+    },
+    {
+     "id": "p077",
+     "name": "Agua con gas 600 ml",
+     "price": 4000,
+     "description": "Natural, limón"
+    },
+    {
+     "id": "p078",
+     "name": "Agua brisa 1 litro",
+     "price": 4000
+    },
+    {
+     "id": "p079",
+     "name": "Jugos del Valle personales",
+     "price": 4000
+    },
+    {
+     "id": "p080",
+     "name": "Jugos del Valle litro",
+     "price": 7000
+    },
+    {
+     "id": "p081",
+     "name": "Bebidas personales",
+     "price": 4000
+    },
+    {
+     "id": "p082",
+     "name": "Coca-Cola litro",
+     "price": 6000
+    },
+    {
+     "id": "p083",
+     "name": "Bebidas 1.5",
+     "price": 9000
+    },
+    {
+     "id": "p084",
+     "name": "Bebida 2.5",
+     "price": 12000
+    },
+    {
+     "id": "p085",
+     "name": "Jugos en agua",
+     "price": 10000,
+     "description": "Mora, mango, maracuyá y más sabores"
+    },
+    {
+     "id": "p086",
+     "name": "Jugos en leche",
+     "price": 15000,
+     "description": "Mora, mango, maracuyá y más sabores"
+    },
+    {
+     "id": "p087",
+     "name": "Limonada natural",
+     "price": 10000
+    },
+    {
+     "id": "p088",
+     "name": "Limonada de mango biche",
+     "price": 15000
+    },
+    {
+     "id": "p089",
+     "name": "Limonada cerezada",
+     "price": 15000
+    },
+    {
+     "id": "p090",
+     "name": "Limonada de coco",
+     "price": 15000
+    }
+   ]
+  }
+ ]
+}

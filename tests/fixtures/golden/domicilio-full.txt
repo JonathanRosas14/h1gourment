@@ -1,0 +1,12 @@
+*Pedido H1 Gourmet*
+Tipo: Domicilio
+Nombre: Ana Pérez
+Teléfono: 3001234567
+Dirección: Calle 10 # 5-20
+Costo de domicilio: se confirma por WhatsApp
+--
+1 x Alas x 6 BBQ - $26.000
+--
+Subtotal: $26.000
+*Total: $26.000*
+Autorizó tratamiento de datos personales (aviso v1.0-fixture, privacidad.html): sí

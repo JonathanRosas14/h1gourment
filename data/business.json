@@ -1,0 +1,13 @@
+{
+  "name": "H1 Gourmet",
+  "tagline": "Comidas rápidas y asados",
+  "whatsapp": { "number": "573044661805" },
+  "schedule": { "timezone": "America/Bogota", "open": "11:00", "close": "23:00", "days": [0, 1, 2, 3, 4, 5, 6] },
+  "tables": { "min": 1, "max": 10 },
+  "tipPercents": [0, 5, 10],
+  "noteMaxLength": 140,
+  "waUrlMaxLength": 2000,
+  "nequi": { "number": "300 000 0000", "isExample": true },
+  "home": { "shortcuts": ["hamburguesas", "alas", "perros"], "featured": "asados" },
+  "legal": { "privacyNoticeVersion": "1.0-borrador", "privacyNoticeUrl": "/privacidad.html" }
+}

@@ -1,0 +1,8 @@
+*Pedido H1 Gourmet*
+Tipo: Mesa 5
+1 x Hamburguesa sencilla
+   + Tocineta
+   Nota: sin cebolla
+2 x Jugos en agua
+Propina voluntaria: $2.050
+*Total: $43.050*

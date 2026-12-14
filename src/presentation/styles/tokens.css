@@ -1,0 +1,11 @@
+/* Tokens del design system v2 (design/v2/prototipo/styles.css :root) */
+@font-face{font-family:Inter;src:url(/fonts/inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+--bg:#140a06;--bg-2:#1c100b;--ink:#ede4d8;--muted:rgba(235,220,205,.64);--muted-off:rgba(235,220,205,.5);
+--gold:#f2c617;--gold-ink:#241a00;--gold-line:rgba(242,198,23,.38);--ember:#e8532b;--ember-text:#ff8a66;--ember-wash:rgba(232,83,43,.14);
+--ok:#4fd17a;--wa:#25b765;--wa-ink:#04170c;--focus:#ffd84a;
+--card:rgba(255,255,255,.06);--card-hi:rgba(255,255,255,.1);--hair:rgba(255,255,255,.1);--field:rgba(255,255,255,.46);--scrim:rgba(8,3,1,.62);
+--r-card:24px;--r-item:20px;--r-thumb:18px;--r-sheet:28px;--ease:cubic-bezier(.16,1,.3,1);
+--g-bg:rgba(255,255,255,.03);
+--g-edge:inset 1px 1px 0 -.5px rgba(255,255,255,.4),inset -1px -1px 0 -.5px rgba(255,255,255,.2),inset 0 0 14px rgba(255,255,255,.05),0 6px 18px rgba(0,0,0,.28);
+--font:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
